@@ -1,0 +1,8 @@
+{
+  "name": "SVJ Lasertech — Salary vs Sales Dashboard",
+  "description": "Month-wise salary to monthly turnover percentage analytics and editable financial ledger for SVJ Lasertech.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
